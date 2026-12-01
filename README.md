@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.2` (2026-11-11)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 50,410 · **Forks**: 10,599 · **Open issues**: 21,855 · **Contributors**: 1,949
+- **Stars**: 50,429 · **Forks**: 10,600 · **Open issues**: 21,856 · **Contributors**: 1,949
 
 ## Totals (cumulative)
 
-- **Releases**: 453 · **Merged PRs**: 13989 · **Open PRs**: 161 · **Closed issues**: 20066 · **Open issues**: 1789 · **Commits**: 36231
+- **Releases**: 453 · **Merged PRs**: 13990 · **Open PRs**: 153 · **Closed issues**: 20071 · **Open issues**: 1785 · **Commits**: 36232
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 66 | 16 | 3 | 17 | 56 |
-| last60d | 2026-10-01 | 8 | 169 | 23 | 17 | 37 | 145 |
-| 90d | 2026-09-01 | 14 | 289 | 28 | 42 | 50 | 284 |
-| last180d | 2026-06-03 | 34 | 549 | 36 | 81 | 66 | 676 |
-| 360d | 2025-12-05 | 58 | 905 | 57 | 192 | 108 | 1304 |
-| last720d | 2024-12-10 | 100 | 1968 | 77 | 569 | 214 | 2438 |
+| 30d | 2026-11-01 | 1 | 66 | 10 | 8 | 13 | 57 |
+| last60d | 2026-10-02 | 8 | 162 | 17 | 20 | 32 | 146 |
+| 90d | 2026-09-02 | 14 | 285 | 20 | 44 | 45 | 285 |
+| last180d | 2026-06-04 | 33 | 548 | 29 | 86 | 62 | 677 |
+| 360d | 2025-12-06 | 58 | 906 | 49 | 197 | 104 | 1305 |
+| last720d | 2024-12-11 | 100 | 1962 | 69 | 573 | 208 | 2432 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:59:14Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:30:15Z._
