@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.17.2` (2026-11-11)
+- **Latest**: `v1.17.3` (2026-12-02)
 - **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 50,429 · **Forks**: 10,600 · **Open issues**: 21,856 · **Contributors**: 1,949
+- **Stars**: 50,466 · **Forks**: 10,607 · **Open issues**: 21,858 · **Contributors**: 1,943
 
 ## Totals (cumulative)
 
-- **Releases**: 453 · **Merged PRs**: 13990 · **Open PRs**: 153 · **Closed issues**: 20071 · **Open issues**: 1785 · **Commits**: 36232
+- **Releases**: 454 · **Merged PRs**: 13992 · **Open PRs**: 153 · **Closed issues**: 20071 · **Open issues**: 1787 · **Commits**: 36232
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 66 | 10 | 8 | 13 | 57 |
-| last60d | 2026-10-02 | 8 | 162 | 17 | 20 | 32 | 146 |
-| 90d | 2026-09-02 | 14 | 285 | 20 | 44 | 45 | 285 |
-| last180d | 2026-06-04 | 33 | 548 | 29 | 86 | 62 | 677 |
-| 360d | 2025-12-06 | 58 | 906 | 49 | 197 | 104 | 1305 |
-| last720d | 2024-12-11 | 100 | 1962 | 69 | 573 | 208 | 2432 |
+| 30d | 2026-11-02 | 2 | 66 | 10 | 8 | 14 | 57 |
+| last60d | 2026-10-03 | 8 | 164 | 16 | 20 | 34 | 146 |
+| 90d | 2026-09-03 | 14 | 283 | 20 | 44 | 46 | 285 |
+| last180d | 2026-06-05 | 34 | 543 | 29 | 85 | 64 | 677 |
+| 360d | 2025-12-07 | 59 | 908 | 49 | 197 | 106 | 1305 |
+| last720d | 2024-12-12 | 100 | 1959 | 69 | 571 | 209 | 2424 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:30:15Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:43:54Z._
