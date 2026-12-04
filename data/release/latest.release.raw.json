@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/hashicorp/terraform/tarball/v1.17.3",
   "zipball_url": "https://api.github.com/repos/hashicorp/terraform/zipball/v1.17.3",
-  "body": "## 1.17.3 (December 2, 2026)\n\n\n"
+  "body": "## 1.17.3 (December 2, 2026)\n\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/hashicorp/terraform/releases/466367003/reactions",
+    "total_count": 2,
+    "+1": 2,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
