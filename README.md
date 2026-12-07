@@ -47,22 +47,32 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,510 · **Forks**: 10,610 · **Open issues**: 21,858 · **Contributors**: 1,941
+- **Stars**: 50,520 · **Forks**: 10,613 · **Open issues**: 21,858 · **Contributors**: 1,943
 
 ## Totals (cumulative)
 
-- **Releases**: 454 · **Merged PRs**: 13992 · **Open PRs**: 154 · **Closed issues**: 20072 · **Open issues**: 1786 · **Commits**: 36232
+- **Releases**: 454 · **Merged PRs**: 13992 · **Open PRs**: 155 · **Closed issues**: 20072 · **Open issues**: 1786 · **Commits**: 36232
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 43 | 10 | 7 | 12 | 25 |
-| last60d | 2026-10-07 | 8 | 144 | 16 | 20 | 30 | 120 |
-| 90d | 2026-09-07 | 14 | 271 | 21 | 41 | 44 | 251 |
-| last180d | 2026-06-09 | 34 | 539 | 30 | 84 | 63 | 648 |
-| 360d | 2025-12-11 | 59 | 892 | 50 | 195 | 103 | 1287 |
-| last720d | 2024-12-16 | 100 | 1951 | 70 | 569 | 208 | 2395 |
+| 30d | 2026-11-07 | 2 | 43 | 11 | 7 | 12 | 25 |
+| last60d | 2026-10-08 | 7 | 141 | 16 | 19 | 30 | 120 |
+| 90d | 2026-09-08 | 14 | 268 | 22 | 41 | 44 | 251 |
+| last180d | 2026-06-10 | 34 | 533 | 31 | 83 | 62 | 648 |
+| 360d | 2025-12-12 | 58 | 891 | 51 | 194 | 102 | 1287 |
+| last720d | 2024-12-17 | 100 | 1950 | 71 | 566 | 208 | 2391 |
+
+## Distribution status
+
+Reported by **134** distros on [repology.org](https://repology.org/project/terraform). **11** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.15.9` | ⚠️ outdated |
+| Nix unstable | `1.17.2` | ⚠️ outdated |
+| Void | `1.17.3` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:14:03Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:34:37Z._
