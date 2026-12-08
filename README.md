@@ -14,11 +14,11 @@ x install terraform
 
 ## Code insight
 
-Total: **621,596** lines of code across **4818** files in the top 5 languages.
+Total: **621,593** lines of code across **4819** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 563,991 | 71,030 | 79,393 | 2094 |
+| Go | 563,988 | 71,033 | 79,395 | 2095 |
 | Json | 29,681 | 0 | 7 | 387 |
 | Hcl | 24,564 | 1,105 | 4,751 | 2307 |
 | Protobuf | 2,829 | 1,771 | 725 | 15 |
@@ -43,36 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.3` (2026-12-02)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 50,520 · **Forks**: 10,613 · **Open issues**: 21,858 · **Contributors**: 1,943
+- **Stars**: 50,530 · **Forks**: 10,615 · **Open issues**: 21,858 · **Contributors**: 1,942
 
 ## Totals (cumulative)
 
-- **Releases**: 454 · **Merged PRs**: 13992 · **Open PRs**: 155 · **Closed issues**: 20072 · **Open issues**: 1786 · **Commits**: 36232
+- **Releases**: 454 · **Merged PRs**: 13995 · **Open PRs**: 155 · **Closed issues**: 20072 · **Open issues**: 1786 · **Commits**: 36234
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 43 | 11 | 7 | 12 | 25 |
-| last60d | 2026-10-08 | 7 | 141 | 16 | 19 | 30 | 120 |
-| 90d | 2026-09-08 | 14 | 268 | 22 | 41 | 44 | 251 |
-| last180d | 2026-06-10 | 34 | 533 | 31 | 83 | 62 | 648 |
-| 360d | 2025-12-12 | 58 | 891 | 51 | 194 | 102 | 1287 |
-| last720d | 2024-12-17 | 100 | 1950 | 71 | 566 | 208 | 2391 |
-
-## Distribution status
-
-Reported by **134** distros on [repology.org](https://repology.org/project/terraform). **11** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.15.9` | ⚠️ outdated |
-| Nix unstable | `1.17.2` | ⚠️ outdated |
-| Void | `1.17.3` | ✅ latest |
+| 30d | 2026-11-08 | 2 | 45 | 12 | 8 | 12 | 27 |
+| last60d | 2026-10-09 | 7 | 142 | 16 | 20 | 30 | 122 |
+| 90d | 2026-09-09 | 14 | 258 | 23 | 41 | 43 | 253 |
+| last180d | 2026-06-11 | 33 | 534 | 32 | 84 | 62 | 650 |
+| 360d | 2025-12-13 | 58 | 893 | 51 | 194 | 102 | 1289 |
+| last720d | 2024-12-18 | 100 | 1948 | 71 | 565 | 207 | 2392 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:34:37Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:35:56Z._
