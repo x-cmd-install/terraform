@@ -14,11 +14,11 @@ x install terraform
 
 ## Code insight
 
-Total: **621,593** lines of code across **4819** files in the top 5 languages.
+Total: **621,646** lines of code across **4819** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 563,988 | 71,033 | 79,395 | 2095 |
+| Go | 564,041 | 71,045 | 79,395 | 2095 |
 | Json | 29,681 | 0 | 7 | 387 |
 | Hcl | 24,564 | 1,105 | 4,751 | 2307 |
 | Protobuf | 2,829 | 1,771 | 725 | 15 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,530 · **Forks**: 10,615 · **Open issues**: 21,858 · **Contributors**: 1,942
+- **Stars**: 50,541 · **Forks**: 10,618 · **Open issues**: 21,859 · **Contributors**: 1,941
 
 ## Totals (cumulative)
 
-- **Releases**: 454 · **Merged PRs**: 13995 · **Open PRs**: 155 · **Closed issues**: 20072 · **Open issues**: 1786 · **Commits**: 36234
+- **Releases**: 454 · **Merged PRs**: 13996 · **Open PRs**: 154 · **Closed issues**: 20072 · **Open issues**: 1787 · **Commits**: 36235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 45 | 12 | 8 | 12 | 27 |
-| last60d | 2026-10-09 | 7 | 142 | 16 | 20 | 30 | 122 |
-| 90d | 2026-09-09 | 14 | 258 | 23 | 41 | 43 | 253 |
-| last180d | 2026-06-11 | 33 | 534 | 32 | 84 | 62 | 650 |
-| 360d | 2025-12-13 | 58 | 893 | 51 | 194 | 102 | 1289 |
-| last720d | 2024-12-18 | 100 | 1948 | 71 | 565 | 207 | 2392 |
+| 30d | 2026-11-09 | 2 | 41 | 11 | 8 | 12 | 28 |
+| last60d | 2026-10-10 | 7 | 143 | 15 | 19 | 31 | 123 |
+| 90d | 2026-09-10 | 12 | 250 | 22 | 40 | 44 | 254 |
+| last180d | 2026-06-12 | 33 | 528 | 31 | 83 | 62 | 651 |
+| 360d | 2025-12-14 | 58 | 894 | 50 | 194 | 103 | 1290 |
+| last720d | 2024-12-19 | 100 | 1949 | 70 | 563 | 207 | 2385 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:35:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:01:13Z._
