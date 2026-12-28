@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,642 · **Forks**: 10,608 · **Open issues**: 21,865 · **Contributors**: 1,940
+- **Stars**: 50,657 · **Forks**: 10,608 · **Open issues**: 21,865 · **Contributors**: 1,940
 
 ## Totals (cumulative)
 
@@ -57,12 +57,22 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 5 | 29 | 8 | 9 | 3 |
-| last60d | 2026-10-28 | 3 | 78 | 36 | 14 | 19 | 70 |
-| 90d | 2026-09-28 | 9 | 185 | 42 | 26 | 39 | 174 |
-| last180d | 2026-06-30 | 29 | 477 | 53 | 77 | 63 | 554 |
-| 360d | 2026-01-01 | 57 | 882 | 71 | 192 | 103 | 1279 |
-| last720d | 2025-01-06 | 100 | 1932 | 93 | 557 | 209 | 2377 |
+| 30d | 2026-11-28 | 1 | 5 | 29 | 8 | 9 | 3 |
+| last60d | 2026-10-29 | 2 | 74 | 36 | 13 | 19 | 70 |
+| 90d | 2026-09-29 | 9 | 180 | 42 | 26 | 39 | 174 |
+| last180d | 2026-07-01 | 29 | 471 | 53 | 77 | 62 | 554 |
+| 360d | 2026-01-02 | 57 | 882 | 71 | 192 | 103 | 1279 |
+| last720d | 2025-01-07 | 100 | 1925 | 93 | 555 | 209 | 2373 |
+
+## Distribution status
+
+Reported by **139** distros on [repology.org](https://repology.org/project/terraform). **16** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.17.3` | ✅ latest |
+| Nix unstable | `1.17.3` | ✅ latest |
+| Void | `1.17.3` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:54:27Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:42:34Z._
