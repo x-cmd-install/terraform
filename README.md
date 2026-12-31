@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 50,680 · **Forks**: 10,608 · **Open issues**: 21,868 · **Contributors**: 1,938
+- **Stars**: 50,698 · **Forks**: 10,610 · **Open issues**: 21,870 · **Contributors**: 1,938
 
 ## Totals (cumulative)
 
-- **Releases**: 454 · **Merged PRs**: 13996 · **Open PRs**: 184 · **Closed issues**: 20076 · **Open issues**: 1792 · **Commits**: 36235
+- **Releases**: 454 · **Merged PRs**: 13996 · **Open PRs**: 181 · **Closed issues**: 20079 · **Open issues**: 1791 · **Commits**: 36235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 4 | 35 | 3 | 11 | 3 |
-| last60d | 2026-10-31 | 2 | 72 | 43 | 12 | 22 | 70 |
-| 90d | 2026-10-01 | 9 | 175 | 49 | 26 | 42 | 174 |
-| last180d | 2026-07-03 | 28 | 465 | 60 | 77 | 65 | 554 |
-| 360d | 2026-01-04 | 57 | 882 | 78 | 192 | 106 | 1279 |
-| last720d | 2025-01-09 | 100 | 1913 | 100 | 552 | 211 | 2338 |
+| 30d | 2026-12-01 | 1 | 3 | 32 | 3 | 12 | 3 |
+| last60d | 2026-11-01 | 2 | 71 | 40 | 12 | 24 | 70 |
+| 90d | 2026-10-02 | 9 | 167 | 46 | 24 | 43 | 174 |
+| last180d | 2026-07-04 | 28 | 465 | 57 | 76 | 67 | 554 |
+| 360d | 2026-01-05 | 57 | 880 | 75 | 192 | 108 | 1279 |
+| last720d | 2025-01-10 | 100 | 1910 | 97 | 550 | 212 | 2338 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for terraform lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:31:39Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:42:28Z._
